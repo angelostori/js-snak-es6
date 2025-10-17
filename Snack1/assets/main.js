@@ -22,7 +22,6 @@ const biciDaCorsa = [
 ]
 
 //cercare la bici con peso minore
-
 let pesoMinore = biciDaCorsa[0].peso
 
 for (let i = 1; i < biciDaCorsa.length; i++) {
@@ -32,4 +31,9 @@ for (let i = 1; i < biciDaCorsa.length; i++) {
          pesoMinore = thisPeso        
     } 
 }
-console.log(pesoMinore);
+//console.log(pesoMinore);
+//prendo il paragrafo nella DOM
+const result = document.getElementById('result')
+//console.log(result);
+//inserisco del testo al suo interno
+result.textContent = `Peso minore: ${pesoMinore}Kg`
