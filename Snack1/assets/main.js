@@ -21,3 +21,15 @@ const biciDaCorsa = [
     {nome : 'Giant', peso : 7.0}
 ]
 
+//cercare la bici con peso minore
+
+let pesoMinore = biciDaCorsa[0].peso
+
+for (let i = 1; i < biciDaCorsa.length; i++) {
+    const thisPeso = biciDaCorsa[i].peso;
+
+    if (thisPeso < pesoMinore) {
+         pesoMinore = thisPeso        
+    } 
+}
+console.log(pesoMinore);
