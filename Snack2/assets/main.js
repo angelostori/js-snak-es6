@@ -7,3 +7,44 @@ Generare numeri random al posto degli 0 nelle proprietà “punti” fatti e “
 Infine, creiamo un nuovo array i cui elementi contengono solo nomi e falli subiti e stampiamo tutto in console.
 */
 
+//Creare un array di oggetti di squadre di calcio.
+//Ogni squadra avrà diverse proprietà: nome, punti fatti, falli subiti.
+const squadre = [
+    {
+        nome: 'Juventus',
+        statistiche: [
+            { puntiFatti: 0 },
+            { falliSubiti: 0 }
+        ]
+    },
+    {
+        nome: 'Inter',
+        statistiche: [
+            { puntiFatti: 0 },
+            { falliSubiti: 0 }
+        ]
+    },
+    {
+        nome: 'Lazio',
+        statistiche: [
+            { puntiFatti: 0 },
+            { falliSubiti: 0 }
+        ]
+    },
+    {
+        nome: 'Napoli',
+        statistiche: [
+            { puntiFatti: 0 },
+            { falliSubiti: 0 }
+        ]
+    },
+    {
+        nome: 'Roma',
+        statistiche: [
+            { puntiFatti: 0 },
+            { falliSubiti: 0 }
+        ]
+    }
+]
+
+//Generare numeri random al posto degli 0 nelle proprietà “punti” fatti e “falli subiti”
